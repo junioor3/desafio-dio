@@ -2,18 +2,18 @@
 
 O desafio será realizar, testes de invasão em maquinas virtuais.
 
-################## AMBIENTE DE MAQUINAS VIRTUAIS ##################
+##################### AMBIENTE DE MAQUINAS VIRTUAIS #####################
 
 As VMs utilizadas no desafio estão, rodando no PROXMOX
 
 - verificar imagem 0.
 
-###################################################################
+#########################################################################
 
-########################### ENUMERAÇÃO ############################
+############################## ENUMERAÇÃO ###############################
 
-1 - Realizado o ping, da maquina atacante para a maquina alvo, com
+1 - Realizado o ping, da maquina atacante para a maquina alvo, com o
 
-o objetivo de testar a conexão.
+ objetivo de testar a conexão.
 
 - verificar imagem 1.
