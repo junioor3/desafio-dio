@@ -12,8 +12,6 @@ As VMs utilizadas no desafio estão, rodando no PROXMOX
 
 ############################## ENUMERAÇÃO ###############################
 
-1 - Realizado o ping, da maquina atacante para a maquina alvo, com o
-
- objetivo de testar a conexão.
+1 - Realizado o ping, da maquina atacante para a maquina alvo, com o objetivo de testar a conexão.
 
 - verificar imagem 1.
